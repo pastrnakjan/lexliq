@@ -28,6 +28,7 @@
   "name": "Lexliq",
   "legalName": "Lexliq s.r.o.",
   "url": "https://www.lexliq.cz/",
+  "logo": "https://www.lexliq.cz/logo.svg",
   "image": "https://www.lexliq.cz/og-image.jpg",
   "description": "Komplexní služby profesionálního likvidátora pro advokátní kanceláře, korporace a podnikatele při ukončování společností.",
   "email": "info@lexliq.cz",
@@ -137,6 +138,7 @@ body {
   align-items: center;
 }
 .nav-logo-mark svg { height: 32px; width: auto; }
+.nav-logo-img { height: 34px; width: auto; display: block; }
 .nav-logo-name {
   font-size: 1.15rem;
   font-weight: 700;
@@ -668,6 +670,8 @@ footer { border-top: 1px solid #e9e9e9; }
   font-weight: 700; font-size: .75rem; color: #fff;
 }
 .footer-logo-name { font-size: 1rem; font-weight: 700; color: #101767; }
+.footer-logo-img { height: 37px; width: auto; display: block; }
+@media (max-width: 420px) { .nav-logo-img { height: 28px; } }
 .footer-nav {
   display: flex;
   justify-content: center;
@@ -750,12 +754,7 @@ footer { border-top: 1px solid #e9e9e9; }
   <div class="container">
     <div class="nav-inner">
       <a href="#" class="nav-logo">
-        <div class="nav-logo-mark">
-          <!-- inline SVG wordmark -->
-          <svg width="64" height="24" viewBox="0 0 64 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <text x="0" y="18" font-family="Inter,sans-serif" font-weight="700" font-size="18" fill="#101767" letter-spacing="-0.5">Lexliq</text>
-          </svg>
-        </div>
+        <img class="nav-logo-img" src="logo.svg" alt="fortis.lexliq" width="183" height="34">
       </a>
       <ul class="nav-links">
         <li><a href="#o-spolecnosti" data-i18n="nav-about">O společnosti</a></li>
@@ -1133,8 +1132,7 @@ footer { border-top: 1px solid #e9e9e9; }
   <div class="container">
     <div class="footer-inner">
       <a href="#" class="footer-logo">
-        <div class="footer-logo-mark">LL</div>
-        <span class="footer-logo-name">Lexliq</span>
+        <img class="footer-logo-img" src="logo.svg" alt="fortis.lexliq" width="199" height="37">
       </a>
       <ul class="footer-nav">
         <li><a href="#o-spolecnosti" data-i18n="nav-about">O společnosti</a></li>
