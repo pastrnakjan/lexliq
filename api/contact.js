@@ -24,7 +24,7 @@ module.exports = async function handler(req, res) {
   try {
     await transporter.sendMail({
       from: '"Lexliq web" <info@lexliq.cz>',
-      to: 'info@lexliq.cz',
+      to: 'pastrnak@lexliq.cz',
       replyTo: email,
       subject: `Nová poptávka – ${jmeno}`,
       text: [
